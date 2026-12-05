@@ -76,4 +76,7 @@ for i in range(0, int(total_people)):
             }
     person_list.append(json)
 
-print(person_list)
+#print(person_list)
+
+celebrity = check_celebrity(len(person_list), person_list)
+print(celebrity)
